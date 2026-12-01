@@ -1,0 +1,24 @@
+GROUP 79 – ANACONDA SETUP
+
+1. Open Anaconda Prompt.
+2. Create the dedicated environment:
+   conda create -n group79-interview python=3.11 -y
+3. Activate it:
+   conda activate group79-interview
+4. Install and register the Jupyter kernel:
+   python -m pip install --upgrade pip
+   python -m pip install jupyter ipykernel
+   python -m ipykernel install --user --name group79-interview --display-name "Python (Group 79 Interview Coach)"
+5. Create a folder named Group_79_Technical_Interview_Coach.
+6. Put 01_Project_Setup.ipynb inside its notebooks subfolder.
+7. From Anaconda Prompt, change directory into the project root:
+   cd path\to\Group_79_Technical_Interview_Coach
+8. Launch Jupyter:
+   jupyter notebook
+9. Open notebooks/01_Project_Setup.ipynb.
+10. In Jupyter, choose Kernel > Change Kernel > Python (Group 79 Interview Coach).
+11. Run cells from top to bottom.
+
+If packages were installed after the notebook kernel started, restart the kernel and rerun the verification cell.
+
+Do not add real API keys or personal/confidential data to the project.

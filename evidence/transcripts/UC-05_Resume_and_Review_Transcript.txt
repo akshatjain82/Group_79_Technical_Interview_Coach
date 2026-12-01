@@ -1,0 +1,42 @@
+UC-05 – Resume and review a previous interview
+===============================================
+
+Evidence sources:
+1. Uploaded SQLite database: interview_sessions and conversation_turns.
+2. Supplied application screenshots: UC05_Resume_01_Completed_Session.png and UC05_Resume_02_Expanded_History.png.
+3. User-confirmed execution result in the conversation.
+
+Resume input:
+Session ID: G79-20261201081743211691
+
+Retrieved session metadata:
+Candidate: Group 79 ML Demo Candidate
+Role: Machine Learning Engineer
+Category: Machine Learning
+Difficulty: Intermediate
+Session status: completed
+
+Actual retrieval result:
+Resume successful: Yes
+Saved attempts visible: 2
+Both previous Machine Learning attempts were visible: Yes
+
+Retrieved history:
+
+Attempt 1 – ML-I-001
+Question/prompt: What is overfitting, and name two ways to reduce it.
+Candidate answer: Overfitting happens when a machine learning model learns the training data—including its noise and random quirks—too closely, resulting in high accuracy on training data but poor performance on new, unseen data.
+Score: 1.17/5
+Matched concepts: None recorded
+Missing concepts: training versus test performance, regularization, cross-validation or early stopping
+Feedback: Few expected concepts were identified; revisit the core ideas.
+
+Attempt 2 – ML-I-001
+Question/prompt: Please clarify the following part(s) of your previous answer: training versus test performance, regularization, cross-validation or early stopping. Explain them in your own words.
+Candidate answer: Overfitting occurs when a model memorizes training data instead of learning general rules, causing high training performance but poor test performance on new data. To fix this, regularization penalizes model complexity so it focuses on broader patterns, while early stopping halts training before the model starts memorizing noise. Finally, cross-validation tests the model across multiple rotating subsets of data to ensure it generalizes reliably.
+Score: 3.83/5
+Matched concepts: regularization, cross-validation or early stopping
+Missing concepts: training versus test performance
+Feedback: Some expected concepts were identified; review the missing concepts.
+
+Conclusion: The application resumed the existing session and displayed both stored attempts. This demonstrates retrieval of previously persisted conversation history (L5). No new answer turn was created by the resume/review action itself.

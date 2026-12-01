@@ -1,0 +1,59 @@
+UC-02 – SQL concept practice (WHERE versus HAVING)
+==================================================
+
+Evidence source: uploaded project SQLite database (interview_sessions and conversation_turns).
+This transcript is reconstructed from stored session/turn records; it is not a verbatim audio transcript.
+
+Session ID: G79-20261130122102723884
+Candidate label: Group79 SQL Demo Candidate
+Target role: SQL Developer
+Category: SQL & Databases
+Difficulty: Beginner
+Status in database: completed
+Created (UTC): 2026-11-30T12:21:02.723926+00:00
+Updated (UTC): 2026-11-30T12:24:44.921765+00:00
+
+TURN 1 – SQL-B-001
+------------------------------------------
+Question / prompt:
+What is the difference between a WHERE clause and a HAVING clause?
+
+Candidate answer:
+WHERE and HAVING are both SQL clauses used to filter data, but they operate at different stages of query execution.
+
+WHERE filters individual rows before grouping and aggregation takes place. It is generally used with conditions on individual column values.
+
+HAVING filters groups after the GROUP BY operation. It is commonly used with aggregate functions such as COUNT(), SUM(), AVG() and MAX().
+
+For example, if we want to retrieve employees whose salary is greater than 50,000, we can use WHERE salary > 50000.
+
+If we want to retrieve departments having more than five employees, we use GROUP BY department followed by HAVING COUNT(*) > 5.
+
+Therefore, WHERE filters rows, whereas HAVING filters aggregated groups.
+
+Evaluation:
+Score: 2.67/5
+Matched concepts: aggregation
+Missing concepts: row filtering, group filtering
+Feedback: Few expected concepts were identified; revisit the core ideas.
+Evaluation method: deterministic_keyword_phrase_baseline
+
+TURN 2 – SQL-B-001
+------------------------------------------
+Question / prompt:
+Please clarify the following part(s) of your previous answer: row filtering, group filtering. Explain them in your own words.
+
+Candidate answer:
+**Row filtering:** Row filtering means selecting individual records from a database table based on a condition. The WHERE clause performs row filtering before GROUP BY and aggregation. For example, WHERE salary > 50000 selects only employees whose salary is greater than 50000.
+
+**Group filtering:** Group filtering means selecting or removing groups after records have been grouped using GROUP BY. The HAVING clause performs group filtering, usually using aggregate conditions. For example, HAVING COUNT(*) > 5 selects only departments that have more than five employees.
+
+Evaluation:
+Score: 5.0/5
+Matched concepts: row filtering, group filtering, aggregation
+Missing concepts: None recorded
+Feedback: Most expected concepts were identified by the baseline matcher.
+Evaluation method: deterministic_keyword_phrase_baseline
+
+Additional observed UI result:
+The supplied application screenshots show first score 2.67/5, clarification for row filtering and group filtering, second score 5.00/5, two attempts in saved history, and a completed/resumed session.

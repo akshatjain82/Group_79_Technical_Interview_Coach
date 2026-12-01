@@ -1,0 +1,15 @@
+{
+  "notebook": "06_Streamlit_Interview_Coach_Application",
+  "project": "P08 - Technical Interview Practice Coach",
+  "selected_capabilities": [
+    "L4 - tools/function calling",
+    "L5 - conversation memory"
+  ],
+  "app_file": "C:\\Users\\akshat.j\\Conversational AI\\Assignment 1\\Group_79_Technical_Interview_Coach\\app.py",
+  "app_source_lines": 237,
+  "static_syntax_check": "PASS",
+  "module_import_check": "PASS",
+  "question_bank_count": 9,
+  "sqlite_database": "C:\\Users\\akshat.j\\Conversational AI\\Assignment 1\\Group_79_Technical_Interview_Coach\\data\\interview_memory.db",
+  "browser_tests": "NOT RUN - record actual results after launching Streamlit"
+}

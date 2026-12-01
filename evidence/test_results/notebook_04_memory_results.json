@@ -1,0 +1,56 @@
+{
+  "notebook": "04_Persistent_Conversation_Memory_L5",
+  "database_path": "C:\\Users\\akshat.j\\Conversational AI\\Assignment 1\\Group_79_Technical_Interview_Coach\\data\\interview_memory.db",
+  "demo_session_id": "G79-20261130102722733583",
+  "persistence_demo": {
+    "session_reloaded": true,
+    "turns_reloaded": 2,
+    "chronological_question_ids": [
+      "PY-B-001",
+      "PY-I-001"
+    ]
+  },
+  "tests": [
+    {
+      "test_id": "MEM-01",
+      "status": "PASS",
+      "description": "session creation and retrieval"
+    },
+    {
+      "test_id": "MEM-02",
+      "status": "PASS",
+      "description": "multiple turns persist chronologically"
+    },
+    {
+      "test_id": "MEM-03",
+      "status": "PASS",
+      "description": "evaluation JSON round-trip"
+    },
+    {
+      "test_id": "MEM-04",
+      "status": "PASS",
+      "description": "recent-context retrieval limit"
+    },
+    {
+      "test_id": "MEM-05",
+      "status": "PASS",
+      "description": "empty answer rejected"
+    },
+    {
+      "test_id": "MEM-06",
+      "status": "PASS",
+      "description": "unknown session rejected"
+    },
+    {
+      "test_id": "MEM-07",
+      "status": "PASS",
+      "description": "invalid session status rejected"
+    },
+    {
+      "test_id": "MEM-08",
+      "status": "PASS",
+      "description": "invalid recent-context limit rejected"
+    }
+  ],
+  "note": "Generated from actual notebook execution. Review before submission."
+}

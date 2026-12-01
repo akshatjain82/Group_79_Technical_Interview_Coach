@@ -1,0 +1,26 @@
+D4 EDGE TEST – No eligible question available
+===============================================
+
+Evidence sources:
+1. Uploaded SQLite database: interview_sessions and conversation_turns.
+2. Supplied application screenshot: EDGE01_No_Eligible_Question.png.
+3. User-confirmed actual execution result in the conversation.
+
+Candidate label: Group 79 DL Demo Candidate
+Target role: Deep Learning Engineer
+Category: Deep Learning
+Difficulty: Advanced
+Session ID: G79-20261201083109950154
+
+Actual result:
+Question displayed: No
+No-question message displayed: Yes
+Displayed message: This interview session has no further unanswered questions.
+Session status: completed
+Saved answer attempts: 0
+Application crash/error: No (as confirmed by user)
+
+Interpretation:
+The question selector returned no eligible question for Deep Learning / Advanced.
+The application completed the session and displayed a controlled message rather than
+crashing. This is an edge-case test, not one of the five primary candidate use cases.

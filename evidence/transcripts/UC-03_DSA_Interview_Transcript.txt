@@ -1,0 +1,47 @@
+UC-03 – DSA problem-solving (linked-list cycle detection)
+=========================================================
+
+Evidence source: uploaded project SQLite database (interview_sessions and conversation_turns).
+This transcript is reconstructed from stored session/turn records; it is not a verbatim audio transcript.
+
+Session ID: G79-20261201075937537988
+Candidate label: Group 79 DSA Demo Candidate
+Target role: Software Engineer
+Category: Data Structures & Algorithms
+Difficulty: Advanced
+Status in database: completed
+Created (UTC): 2026-12-01T07:59:37.538033+00:00
+Updated (UTC): 2026-12-01T08:05:39.328652+00:00
+
+TURN 1 – DSA-A-001
+------------------------------------------
+Question / prompt:
+Explain how you would detect a cycle in a linked list and analyze the complexity.
+
+Candidate answer:
+The most optimal way to detect a cycle in a linked list is Floyd’s Cycle-Finding Algorithm (also known as the Tortoise and Hare algorithm), which uses two pointers moving at different speeds to achieve O(n) time and O(1) space complexity.
+
+Evaluation:
+Score: 2.92/5
+Matched concepts: O(n) time, O(1) space
+Missing concepts: slow and fast pointers, cycle detection
+Feedback: Some expected concepts were identified; review the missing concepts.
+Evaluation method: deterministic_keyword_phrase_baseline
+
+TURN 2 – DSA-A-001
+------------------------------------------
+Question / prompt:
+Please clarify the following part(s) of your previous answer: slow and fast pointers, cycle detection. Explain them in your own words.
+
+Candidate answer:
+Think of slow and fast pointers like two runners on a track moving at different speeds, and cycle detection as the moment the faster runner laps the slower one.
+
+Evaluation:
+Score: 2.92/5
+Matched concepts: slow and fast pointers, cycle detection
+Missing concepts: O(n) time, O(1) space
+Feedback: Some expected concepts were identified; review the missing concepts.
+Evaluation method: deterministic_keyword_phrase_baseline
+
+Additional observed UI result:
+The supplied application screenshots show the DSA-A-001 question, first answer/evaluation, contextual clarification and second answer. Both stored turns have a score of 2.92/5. The evaluator's matched/missing concept lists changed between attempts.

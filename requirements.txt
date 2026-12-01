@@ -1,0 +1,5 @@
+jupyter
+ipykernel
+streamlit
+pandas
+pytest

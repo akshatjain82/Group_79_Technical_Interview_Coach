@@ -1,0 +1,55 @@
+GROUP 79 – PHASE I EVIDENCE INDEX
+================================
+
+This package contains original screenshots supplied in the conversation, transcripts reconstructed from the uploaded SQLite database, and original notebook JSON test outputs.
+Screenshots have been copied without image editing. Filenames have been made descriptive for report/repository use.
+
+SCREENSHOTS
+-----------
+UC01_Python_01_Start_Interview.png  <-  original upload: image(20261130-104617).png
+UC01_Python_02_First_Evaluation.png  <-  original upload: image(20261130-105005).png
+UC01_Python_03_Clarification_Prompt.png  <-  original upload: image(20261130-105107).png
+UC01_Python_04_Saved_Answer_History.png  <-  original upload: image(20261130-110109).png
+UC01_Python_05_Completed_Session.png  <-  original upload: image(20261130-110250).png
+UC02_SQL_01_First_Evaluation_and_Clarification.png  <-  original upload: image(20261130-122244).png
+UC02_SQL_02_Evaluation_Summary.png  <-  original upload: image(20261130-122257).png
+UC02_SQL_03_First_Answer_History.png  <-  original upload: image(20261130-122309).png
+UC02_SQL_04_Second_Evaluation.png  <-  original upload: image(20261130-122435).png
+UC02_SQL_05_Two_Attempts_History.png  <-  original upload: image(20261130-122451).png
+UC02_SQL_06_Completed_Session.png  <-  original upload: image(20261130-122548).png
+UC02_SQL_07_Resume_Screen.png  <-  original upload: image(20261130-122755).png
+UC02_SQL_08_Resumed_Session.png  <-  original upload: image(20261130-122859).png
+UC03_DSA_01_Question.png  <-  original upload: uc02_screenshot_F1.png
+UC03_DSA_02_First_Evaluation.png  <-  original upload: uc02_screenshot_F2.png
+UC03_DSA_03_Clarification_Answer.png  <-  original upload: uc02_screenshot_F3.png
+UC03_DSA_04_Completed_History.png  <-  original upload: uc02_screenshot_F4.png
+UC04_ML_01_Question.png  <-  original upload: uc03_screenshot_G1.png
+UC04_ML_02_First_Evaluation_and_Clarification.png  <-  original upload: uc03_screenshot_G2.png
+UC04_ML_03_Second_Evaluation.png  <-  original upload: uc03_screenshot_G3.png
+UC04_ML_04_Resumed_Session.png  <-  original upload: uc03_screenshot_G4.png
+UC05_Resume_01_Completed_Session.png  <-  original upload: uc04_screenshot_H1.png
+UC05_Resume_02_Expanded_History.png  <-  original upload: uc04_screenshot_H2.png
+EDGE01_No_Eligible_Question.png  <-  original upload: uc05_screenshot_I1.png
+NEG01_Empty_Answer_Rejected.png  <-  original upload: image(20261130-112602).png
+
+TRANSCRIPTS
+-----------
+UC-01_Python_Interview_Transcript.txt – reconstructed from SQLite session G79-20261130104618307263.
+UC-02_SQL_Interview_Transcript.txt – reconstructed from SQLite session G79-20261130122102723884.
+UC-03_DSA_Interview_Transcript.txt – reconstructed from SQLite session G79-20261201075937537988.
+UC-04_ML_Interview_Transcript.txt – reconstructed from SQLite session G79-20261201081743211691.
+UC-05_Resume_and_Review_Transcript.txt – SQLite history plus user-confirmed resume observation and screenshots.
+D4_EDGE01_No_Eligible_Question.txt – SQLite session metadata plus user-confirmed UI result.
+D4_NEG01_Empty_Answer_Rejected.txt – screenshot observation plus notebook-level NEG-01 result.
+
+EVIDENCE INTEGRITY / LIMITATIONS
+-------------------------------
+1. The transcripts are reconstructed from stored database records and screenshots; they are not audio recordings or verbatim spoken transcripts.
+2. The no-eligible-question scenario is included as a D4 edge test, not as a primary D1 use case.
+3. Notebook-level tests are not described as Streamlit browser tests.
+4. notebook_06_setup_evidence.json explicitly says browser tests were NOT RUN at the time it was generated.
+5. The uploaded ZIP's tests/ folder was empty; no pytest test source files were added by this evidence packaging step.
+6. User-supplied screenshot originals are included as-is. Screenshots not present in the current runtime could not be added.
+
+Screenshot files copied: 25
+Screenshot source files missing: 0

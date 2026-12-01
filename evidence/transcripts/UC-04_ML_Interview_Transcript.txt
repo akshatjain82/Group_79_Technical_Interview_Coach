@@ -1,0 +1,47 @@
+UC-04 – Machine Learning concept practice (overfitting)
+=======================================================
+
+Evidence source: uploaded project SQLite database (interview_sessions and conversation_turns).
+This transcript is reconstructed from stored session/turn records; it is not a verbatim audio transcript.
+
+Session ID: G79-20261201081743211691
+Candidate label: Group 79 ML Demo Candidate
+Target role: Machine Learning Engineer
+Category: Machine Learning
+Difficulty: Intermediate
+Status in database: completed
+Created (UTC): 2026-12-01T08:17:43.211724+00:00
+Updated (UTC): 2026-12-01T08:22:38.655811+00:00
+
+TURN 1 – ML-I-001
+------------------------------------------
+Question / prompt:
+What is overfitting, and name two ways to reduce it.
+
+Candidate answer:
+Overfitting happens when a machine learning model learns the training data—including its noise and random quirks—too closely, resulting in high accuracy on training data but poor performance on new, unseen data.
+
+Evaluation:
+Score: 1.17/5
+Matched concepts: None recorded
+Missing concepts: training versus test performance, regularization, cross-validation or early stopping
+Feedback: Few expected concepts were identified; revisit the core ideas.
+Evaluation method: deterministic_keyword_phrase_baseline
+
+TURN 2 – ML-I-001
+------------------------------------------
+Question / prompt:
+Please clarify the following part(s) of your previous answer: training versus test performance, regularization, cross-validation or early stopping. Explain them in your own words.
+
+Candidate answer:
+Overfitting occurs when a model memorizes training data instead of learning general rules, causing high training performance but poor test performance on new data. To fix this, regularization penalizes model complexity so it focuses on broader patterns, while early stopping halts training before the model starts memorizing noise. Finally, cross-validation tests the model across multiple rotating subsets of data to ensure it generalizes reliably.
+
+Evaluation:
+Score: 3.83/5
+Matched concepts: regularization, cross-validation or early stopping
+Missing concepts: training versus test performance
+Feedback: Some expected concepts were identified; review the missing concepts.
+Evaluation method: deterministic_keyword_phrase_baseline
+
+Additional observed UI result:
+The supplied application screenshots show first score 1.17/5, a clarification prompt, second score 3.83/5, and both attempts visible after resume/restart.

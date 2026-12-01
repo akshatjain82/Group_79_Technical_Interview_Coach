@@ -1,0 +1,64 @@
+{
+  "notebook": "05_Conversation_Orchestrator_L1_L5",
+  "project": "P08 - Technical Interview Practice Coach",
+  "selected_capabilities": [
+    "L4 - tools/function calling",
+    "L5 - conversation memory"
+  ],
+  "database_path": "C:\\Users\\akshat.j\\Conversational AI\\Assignment 1\\Group_79_Technical_Interview_Coach\\data\\interview_memory.db",
+  "functional_scenarios": [
+    {
+      "scenario_id": "UC-01",
+      "description": "Start a role/category/difficulty-specific interview",
+      "observed": "session=G79-20261130103601972192; question=PY-B-001",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "UC-02",
+      "description": "Evaluate a candidate answer with the L4 tool",
+      "observed": "score=0.45/5; missing=['mutability', 'ordered collection', 'syntax']",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "UC-03",
+      "description": "Ask a clarification based on the previous answer's missing concepts",
+      "observed": "follow_up_saved=True; turns=2",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "UC-04",
+      "description": "Resume a session, retrieve prior turns and avoid repeating an answered question",
+      "observed": "retrieved_turns=2; repeated_question=False; session=completed",
+      "status": "PASS"
+    },
+    {
+      "scenario_id": "UC-05",
+      "description": "Handle a category/difficulty combination with no available bank question",
+      "observed": "No question returned; session completed gracefully",
+      "status": "PASS"
+    }
+  ],
+  "negative_tests": [
+    {
+      "test_id": "NEG-01",
+      "description": "Reject an empty candidate answer",
+      "status": "PASS",
+      "observed_exception": "ValueError",
+      "message": "Answer must be a non-empty string."
+    },
+    {
+      "test_id": "NEG-02",
+      "description": "Reject a confidence value outside the allowed 1–5 range",
+      "status": "PASS",
+      "observed_exception": "ValueError",
+      "message": "Confidence must be an integer from 1 to 5."
+    }
+  ],
+  "smoke_test": {
+    "session_id": "G79-20261130103601907289",
+    "question_id": "PY-B-001",
+    "score_out_of_5": 0.45,
+    "persisted_turns": 1
+  },
+  "note": "Generated from this notebook execution. Review actual outputs and capture supporting screenshots/transcripts before including in the assignment report."
+}

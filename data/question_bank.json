@@ -1,0 +1,111 @@
+[
+  {
+    "question_id": "PY-B-001",
+    "prompt": "What is the difference between a list and a tuple in Python?",
+    "category": "Python",
+    "difficulty": "Beginner",
+    "expected_concepts": [
+      "mutability",
+      "ordered collection",
+      "syntax"
+    ],
+    "time_limit_minutes": 3
+  },
+  {
+    "question_id": "PY-I-001",
+    "prompt": "Explain how Python decorators work and give one practical use case.",
+    "category": "Python",
+    "difficulty": "Intermediate",
+    "expected_concepts": [
+      "higher-order function",
+      "wrapper",
+      "function metadata or reuse"
+    ],
+    "time_limit_minutes": 3
+  },
+  {
+    "question_id": "DSA-B-001",
+    "prompt": "What is the time complexity of searching for an item in an unsorted array?",
+    "category": "Data Structures & Algorithms",
+    "difficulty": "Beginner",
+    "expected_concepts": [
+      "linear search",
+      "O(n)",
+      "worst-case analysis"
+    ],
+    "time_limit_minutes": 3
+  },
+  {
+    "question_id": "DSA-A-001",
+    "prompt": "Explain how you would detect a cycle in a linked list and analyze the complexity.",
+    "category": "Data Structures & Algorithms",
+    "difficulty": "Advanced",
+    "expected_concepts": [
+      "slow and fast pointers",
+      "cycle detection",
+      "O(n) time",
+      "O(1) space"
+    ],
+    "time_limit_minutes": 3
+  },
+  {
+    "question_id": "ML-B-001",
+    "prompt": "What is the difference between supervised and unsupervised learning?",
+    "category": "Machine Learning",
+    "difficulty": "Beginner",
+    "expected_concepts": [
+      "labelled data",
+      "unlabelled data",
+      "learning objective"
+    ],
+    "time_limit_minutes": 3
+  },
+  {
+    "question_id": "ML-I-001",
+    "prompt": "What is overfitting, and name two ways to reduce it.",
+    "category": "Machine Learning",
+    "difficulty": "Intermediate",
+    "expected_concepts": [
+      "training versus test performance",
+      "regularization",
+      "cross-validation or early stopping"
+    ],
+    "time_limit_minutes": 3
+  },
+  {
+    "question_id": "DL-I-001",
+    "prompt": "Why are activation functions used in neural networks?",
+    "category": "Deep Learning",
+    "difficulty": "Intermediate",
+    "expected_concepts": [
+      "non-linearity",
+      "learn complex functions",
+      "gradient-based training"
+    ],
+    "time_limit_minutes": 3
+  },
+  {
+    "question_id": "SQL-B-001",
+    "prompt": "What is the difference between a WHERE clause and a HAVING clause?",
+    "category": "SQL & Databases",
+    "difficulty": "Beginner",
+    "expected_concepts": [
+      "row filtering",
+      "group filtering",
+      "aggregation"
+    ],
+    "time_limit_minutes": 3
+  },
+  {
+    "question_id": "SQL-A-001",
+    "prompt": "Explain the purpose of an index and one trade-off associated with using indexes.",
+    "category": "SQL & Databases",
+    "difficulty": "Advanced",
+    "expected_concepts": [
+      "faster reads",
+      "storage overhead",
+      "write/update overhead"
+    ],
+    "time_limit_minutes": 3
+  }
+]

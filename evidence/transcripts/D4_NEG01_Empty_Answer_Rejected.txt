@@ -1,0 +1,20 @@
+D4 NEGATIVE TEST – Empty answer rejection
+==========================================
+
+Evidence sources:
+1. Supplied Streamlit screenshot: NEG01_Empty_Answer_Rejected.png.
+2. Notebook 05 orchestrator results JSON (NEG-01).
+
+Actual UI observation from screenshot:
+The application displayed: "Answer could not be submitted: Answer must be a non-empty string."
+The candidate's answer was not saved as an answer attempt.
+
+Notebook-level execution:
+Test ID: NEG-01
+Status: PASS
+Observed exception: ValueError
+Message: Answer must be a non-empty string.
+
+Note:
+The screenshot and notebook-level negative test are related evidence. The notebook test
+is not being represented as a browser UI execution.
